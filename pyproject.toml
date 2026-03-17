@@ -8,6 +8,6 @@ dependencies = [
     "numpy<2",
     "scikit-learn",
     "scipy",
-    "tensorflow==2.13",
-    "keras==2.13",
+    "tensorflow==2.13.1",
+    "keras==2.13.1",
 ]
