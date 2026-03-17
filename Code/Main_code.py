@@ -20,6 +20,6 @@ for i in range(4):
         axs[i, j].imshow(image_numpy, cmap='gray')  # Plot the image
         axs[i, j].axis('off')  # Turn off axis
         axs[i, j].set_title(f"Label: {label}")  # Set title with label
-
+#´ update
 plt.tight_layout()  # Adjust layout
 plt.show()  # Show plot
