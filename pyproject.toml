@@ -1,13 +1,13 @@
 [project]
 name = "active-learning-project"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
-    "kaggle>=2.0.0",
-    "matplotlib>=3.10.8",
-    "numpy>=2.4.3",
-    "scikit-learn>=1.8.0",
-    "scipy>=1.17.1",
+    "kaggle",
+    "matplotlib",
+    "numpy<2",
+    "scikit-learn",
+    "scipy",
+    "tensorflow==2.13",
+    "keras==2.13",
 ]
