@@ -2,6 +2,40 @@ import torch
 import torchvision
 import torchvision.transforms as transforms
 import matplotlib.pyplot as plt
+import numpy as np
+
+from torch.utils.data import Subset, DataLoader
+from sklearn.model_selection import train_test_split
+
+# Reproducibility
+torch.manual_seed(32)
+np.random.seed(32)
+
+# -----------------------------
+# 1. Load Fashion-MNIST
+# -----------------------------
+transform = transforms.ToTensor()
+
+train_dataset = torchvision.datasets.FashionMNIST(
+    root='./data',
+    train=True,
+    download=True,
+    transform=transform
+)
+
+test_dataset = torchvision.datasets.FashionMNIST(
+    root='./data',
+    train=False,
+    download=True,
+    transform=transform
+)
+
+print("Train size:", len(train_dataset))
+print("Test size :", len(test_dataset))
+
+
+
+
 
 # Define the transformation
 transform = transforms.ToTensor()
