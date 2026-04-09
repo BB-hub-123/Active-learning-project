@@ -236,15 +236,21 @@ nice_labels = {
 }
 
 for strategy in strategies:
+    acc_array = np.array(all_results[strategy])  #(n_runs, n_rounds)
+    mean = acc_array.mean(axis=0)
+    std = acc_array.std(axis=0)
+
     plt.plot(
-        sizes_reference,
-        mean_results[strategy],
-        marker="o",
-        linewidth=2.5,
-        markersize=6,
+        sizes_reference, mean,
+        marker="o", linewidth=2.5, markersize=6,
         label=nice_labels[strategy]
     )
-
+    plt.fill_between(
+        sizes_reference,
+        mean - std,
+        mean + std,
+        alpha=0.15
+    )
 plt.xlabel("Number of labeled samples", fontsize=12)
 plt.ylabel("Mean test accuracy over 5 runs", fontsize=12)
 plt.title("Active Learning on Fashion-MNIST", fontsize=14)
