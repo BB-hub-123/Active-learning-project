@@ -9,6 +9,7 @@ dependencies = [
     "numpy<2",
     "scikit-learn",
     "scipy",
+    "tensorflow>=2.13.1",
     "tensorflow-macos==2.13.0",
     "tensorflow-metal==1.0.1",
     "torch>=2.1.2",
